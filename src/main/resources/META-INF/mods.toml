@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="mewmixauth"
+version="1.0.0"
+displayName="MewMixAuth"
+authors="mewmix15"
+description='''Password gate for the protected mewmix15 account.'''
+
+[[dependencies.mewmixauth]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.mewmixauth]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="BOTH"
